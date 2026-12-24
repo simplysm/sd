@@ -1,0 +1,89 @@
+심플리즘 라이선스 1.0
+
+Copyright (c) 심플리즘 주식회사
+
+1. 대상
+   이 라이선스는 심플리즘 주식회사(이하 「심플리즘」)가 내놓은 프로그램과 라이브러리(이하 「소프트웨어」)에 적용됩니다. 소프트웨어를 써서 만든 시스템 자체에는 적용되지 않습니다. 이 라이선스는 소프트웨어의 원본 소스코드를 받을 권리를 주지 않습니다.
+
+2. 프로그램
+   심플리즘이 공개한 프로그램(VS Code 확장, 데스크탑 앱, 모바일 앱 등)은 누구나 설치해 쓸 수 있습니다. 회사 업무에 써도 됩니다.
+
+3. 라이브러리와 개발 도구
+   심플리즘이나 심플리즘의 협력사가 제공한 시스템(이하 「받은 시스템」)을 위해 다음과 같이 쓸 수 있습니다.
+   - 받은 시스템을 고치고, 기능을 더하고, 빌드하기
+   - 받은 시스템에 라이브러리가 들어간 채로 운영하고, 그 사용자에게 제공하기
+   - 이 일을 맡긴 업체에 필요한 만큼 건네기. 그 업체는 맡은 일에만 쓸 수 있습니다.
+   - 백업과 기술임치를 위해 복사하기
+
+   유지보수 계약이 끝나도 이미 받은 버전은 계속 이렇게 쓸 수 있습니다. 새 버전을 받는 것은 계약에 따릅니다.
+
+4. 심플리즘의 허락 없이 할 수 없는 것
+   - 라이브러리로 받은 시스템과 따로 쓰는 새 시스템을 만들기
+   - 소프트웨어나 그 일부를 떼어 남에게 배포, 판매, 대여하거나 공개하기
+   - 소프트웨어를 역분석하기. 법이 허용하는 경우는 예외입니다.
+   - 소프트웨어를 자기가 만든 것으로 표시하거나 저작권 표시를 지우기. 개발 도구로 빌드하면서 표시가 빠지는 것은 괜찮습니다.
+
+5. 권리
+   소프트웨어의 모든 권리는 심플리즘에 있습니다. 특허는 이 라이선스가 허락한 사용에 필요한 만큼만 허락합니다.
+
+6. 다른 사람이 만든 부분
+   소프트웨어에 든 제3자의 코드와 글꼴에는 그 라이선스가 적용됩니다.
+
+7. 별도 계약
+   심플리즘이나 심플리즘의 협력사와 맺은 계약이 이 라이선스와 다르면 계약을 따릅니다.
+
+8. 보증과 책임
+   계약에 따로 정하지 않았으면, 소프트웨어는 있는 그대로 제공됩니다. 심플리즘은 법이 허용하는 범위에서 보증하지 않으며, 사용으로 생긴 손해를 책임지지 않습니다.
+
+9. 종료
+   이 라이선스를 어긴 사람이 심플리즘의 통지를 받고 30일 안에 바로잡지 않으면 사용할 권리가 끝납니다. 이미 운영하는 받은 시스템을 그대로 쓰는 것은 끝나지 않습니다.
+
+10. 준거법
+    대한민국 법을 따릅니다. 번역본과 한국어본이 다르면 한국어본을 따릅니다.
+
+---
+
+Simplysm License 1.0
+
+This is an English translation of the Korean text above. If the Korean text and this translation differ, the Korean text prevails.
+
+Copyright (c) Simplysm Co., Ltd.
+
+1. Scope
+   This license applies to the programs and libraries (the "Software") released by Simplysm Co., Ltd. ("Simplysm"). It does not apply to the systems themselves that are built using the Software. This license does not give you any right to receive the original source code of the Software.
+
+2. Programs
+   Anyone may install and use the programs that Simplysm has made public (VS Code extensions, desktop apps, mobile apps, and the like). You may also use them for your company's business.
+
+3. Libraries and development tools
+   For a system provided to you by Simplysm or a Simplysm partner (a "Received System"), you may use them as follows.
+   - Modify the Received System, add features to it, and build it
+   - Operate the Received System with the libraries included in it, and provide it to its users
+   - Hand them, to the extent necessary, to a contractor you have engaged for this work. That contractor may use them only for the work it was engaged for.
+   - Copy them for backup and for technology escrow
+
+   Even after a maintenance contract ends, you may continue to use the versions you have already received in this way. Receiving new versions is governed by the contract.
+
+4. What you may not do without Simplysm's permission
+   - Use the libraries to create a new system that is used separately from the Received System
+   - Separate the Software or any part of it and distribute, sell, rent, or publish it to others
+   - Reverse engineer the Software, except where the law permits it
+   - Present the Software as your own work, or remove copyright notices. It is acceptable for notices to be dropped when the development tools build the software.
+
+5. Rights
+   All rights in the Software belong to Simplysm. Patents are licensed only to the extent necessary for the use permitted by this license.
+
+6. Parts made by others
+   Third-party code and fonts included in the Software are subject to their own licenses.
+
+7. Separate agreements
+   If an agreement you have made with Simplysm or a Simplysm partner differs from this license, the agreement prevails.
+
+8. Warranty and liability
+   Unless an agreement provides otherwise, the Software is provided as is. To the extent permitted by law, Simplysm gives no warranty and is not liable for any damage arising from its use.
+
+9. Termination
+   If a person who violates this license does not cure the violation within 30 days after receiving notice from Simplysm, that person's right to use the Software ends. The right to keep using, as it is, a Received System that is already in operation does not end.
+
+10. Governing law
+    This license is governed by the laws of the Republic of Korea. If a translation differs from the Korean version, the Korean version prevails.
